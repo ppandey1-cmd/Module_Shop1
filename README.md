@@ -139,10 +139,10 @@ Each module includes the program logic, C++ source code, program output, and com
 Module_Shop1/
 │
 ├── README.md
-├── Week_1_Module_Submission.pdf
-├── Week_2_Module_Submission.pdf
-├── Week_3_Module_Submission.pdf
-└── Week_4_Module_Submission.pdf
+├── Week_1_Final.pdf
+├── Week_2_Final.pdf
+├── Week_3_Final.pdf
+└── Week_4_Final.pdf
 ```
 
 ---
