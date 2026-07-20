@@ -1,18 +1,20 @@
 # 📘 3rd Year Computer Science Module Assignments
 
-Welcome to my **Computer Science Module Assignments** repository.
+Welcome to my GitHub repository!
 
-This repository contains my weekly programming module submissions completed during the **3rd Year of Computer Science**. Each module includes the problem statement, solution logic, source code, executed output, and complexity analysis (where applicable).
+This repository contains my weekly Computer Science module assignments completed during my **3rd year of B.Tech (Computer Science)**. I created this repository to keep all my assignments organized in one place and to track my learning throughout the semester.
+
+Each module includes the program logic, C++ source code, program output, and complexity analysis wherever required.
 
 ---
 
 ## 👨‍🎓 Student Details
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Praduman Kumar Pandey |
-| **Roll Number** | 2404920100243 |
-| **Course** | B.Tech – Computer Science (3rd Year) |
+| Details         | Information                          |
+| --------------- | ------------------------------------ |
+| **Name**        | Praduman Kumar Pandey                |
+| **Roll Number** | 2404920100243                        |
+| **Course**      | B.Tech – Computer Science (3rd Year) |
 
 ---
 
@@ -20,111 +22,120 @@ This repository contains my weekly programming module submissions completed duri
 
 ## 📅 Week 1 – Programming Practice
 
-**Language:** C++
+**Language Used:** C++
 
-### 📚 Topics Covered
-- ⭐ Star Patterns
-- 🔢 Number Patterns
-- Square Pattern
-- Hollow Square Pattern
-- Triangle Pattern
-- Inverted Triangle Pattern
-- Pyramid Pattern
-- Diamond Pattern
-- Half Diamond Pattern
-- Various Number Patterns
+### Topics Covered
 
-### 📄 Submission Includes
-- ✅ Logic and approach
-- ✅ C++ source code
-- ✅ Executed output proof
+* Star Patterns
+* Number Patterns
+* Square Pattern
+* Hollow Square Pattern
+* Triangle Pattern
+* Inverted Triangle Pattern
+* Pyramid Pattern
+* Diamond Pattern
+* Half Diamond Pattern
+* Different Number Patterns
+
+### This Module Includes
+
+* Logic and approach for each program
+* C++ source code
+* Program output
 
 ---
 
-## 📅 Week 2 – Searching & Sorting Algorithms
+## 📅 Week 2 – Searching and Sorting Algorithms
 
-**Language:** C++
+**Language Used:** C++
 
-### 📚 Topics Covered
-- Linear Search
-- Binary Search
-- Bubble Sort
-- Insertion Sort
-- Selection Sort
+### Topics Covered
 
-### 💡 Problems Solved
-- Fraud Transaction Detection using Linear Search
-- Server Log Search using Binary Search
-- Sort Employee Salaries using Bubble Sort
-- Sort Website Response Time using Insertion Sort
-- Prioritize Bug Reports using Selection Sort
+* Linear Search
+* Binary Search
+* Bubble Sort
+* Insertion Sort
+* Selection Sort
 
-### 📄 Submission Includes
-- ✅ C++ source code
-- ✅ Logic and approach
-- ✅ Time & Space Complexity
-- ✅ Executed output proof
+### Practice Problems
+
+* Fraud Transaction Detection
+* Server Log Search
+* Employee Salary Sorting
+* Website Response Time Sorting
+* Bug Report Prioritization
+
+### This Module Includes
+
+* C++ programs
+* Logic and explanation
+* Time & Space Complexity
+* Program output
 
 ---
 
 ## 📅 Week 3 – Advanced Sorting Algorithms
 
-**Language:** C++
+**Language Used:** C++
 
-### 📚 Topics Covered
-- Merge Sort
-- Quick Sort
-- Heap Sort
-- Statistical Analysis using Sorting
+### Topics Covered
 
-### 💡 Problems Solved
-- Placement Package Sorting
-- Order Processing Time Analysis
-- Server Response Time Sorting
-- Trade Value Analysis
-- Player Score Ranking
-- Emergency Response Time Analysis
+* Merge Sort
+* Quick Sort
+* Heap Sort
+* Sorting-based Statistical Analysis
 
-### 📄 Submission Includes
-- ✅ C++ implementations
-- ✅ Logic and approach
-- ✅ Time & Space Complexity
-- ✅ Executed output proof
+### Practice Problems
 
----
+* Placement Package Sorting
+* Order Processing Analysis
+* Server Response Time Sorting
+* Trade Value Analysis
+* Player Score Ranking
+* Emergency Response Time Analysis
 
-## 📅 Week 4 – Time & Space Complexity Analysis
+### This Module Includes
 
-**Language:** C++
-
-### 📚 Topics Covered
-- Algorithm Analysis
-- Time Complexity
-- Space Complexity
-- Big O Notation
-- Omega (Ω) Notation
-- Theta (Θ) Notation
-- Best, Average & Worst Case Analysis
-- Loop Complexity
-- Nested Loop Complexity
-- Logarithmic Complexity
-
-### 💡 Problems Solved
-- Print numbers from 1 to N
-- Sum of first N natural numbers
-- Power Calculation (A^B)
-
-### 📄 Additional Work
-- Complexity analysis of Week 1
-- Complexity analysis of Week 2
-- Complexity analysis of Week 3
-- Optimized approach explanations
+* C++ implementations
+* Logic and explanation
+* Time & Space Complexity
+* Program output
 
 ---
 
-# 📄 Repository Contents
+## 📅 Week 4 – Time and Space Complexity
 
-```
+**Language Used:** C++
+
+### Topics Covered
+
+* Algorithm Analysis
+* Time Complexity
+* Space Complexity
+* Big O Notation
+* Omega (Ω) Notation
+* Theta (Θ) Notation
+* Best, Average and Worst Case
+* Loop Complexity
+* Nested Loop Complexity
+* Logarithmic Complexity
+
+### Programs
+
+* Print numbers from 1 to N
+* Sum of first N natural numbers
+* Calculate A raised to the power B
+
+### Additional Work
+
+* Complexity analysis of previous modules
+* Optimized approaches wherever applicable
+
+---
+
+# 📁 Repository Structure
+
+```text
 Module_Shop1/
 │
 ├── README.md
@@ -136,61 +147,47 @@ Module_Shop1/
 
 ---
 
-# 📑 PDF Files Included
+# 📄 Files Included
 
-- 📘 Week 1 Module Submission
-- 📘 Week 2 Module Submission
-- 📘 Week 3 Module Submission
-- 📘 Week 4 Module Submission
+This repository contains the PDF submissions for all completed modules. Every PDF includes:
 
-Each PDF contains:
-- ✔️ Problem Statement
-- ✔️ Logic & Approach
-- ✔️ Source Code
-- ✔️ Program Output
-- ✔️ Complexity Analysis (where applicable)
+* Problem statement
+* Logic and approach
+* C++ source code
+* Program output
+* Complexity analysis (where required)
 
 ---
 
 # 🛠️ Technologies Used
 
-- 💻 C++
-- 🌿 Git
-- 🐙 GitHub
-- 📄 PDF Documentation
+* C++
+* Git
+* GitHub
 
 ---
 
-# 🎯 Purpose of this Repository
+# 🎯 Purpose
 
-This repository serves as a structured collection of my weekly Computer Science programming assignments. It demonstrates my understanding of:
-
-- Programming Fundamentals
-- Pattern Printing
-- Searching Algorithms
-- Sorting Algorithms
-- Algorithm Analysis
-- Time & Space Complexity
+The main purpose of this repository is to keep my weekly assignments organized and maintain a record of my programming practice. It also helps me review my work and improve my understanding of programming concepts like pattern printing, searching, sorting, and algorithm analysis.
 
 ---
 
-# 🚀 Future Updates
+# 🚀 Future Plans
 
-This repository will continue to be updated with:
+I will continue updating this repository with:
 
-- 📚 Upcoming Weekly Modules
-- 💻 Programming Practice
-- 🧠 Data Structures & Algorithms
-- 📄 Lab Assignments
-- 🚀 Mini Projects
-
----
-
-## ⭐ Support
-
-If you found this repository useful, consider giving it a **⭐ Star**.
+* Future weekly modules
+* More C++ and java also practice programs
+* Data Structures & Algorithms
+* Lab assignments
+* Mini projects
 
 ---
 
+### Thank you for visiting my repository!
 
-**Made with ❤️ by Praduman Pandey**
+If you find this repository helpful, feel free to give it a ⭐.
+
+**— Praduman Pandey**
+
