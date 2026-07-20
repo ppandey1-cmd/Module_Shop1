@@ -43,7 +43,7 @@ This repository contains my weekly programming module submissions completed duri
 
 ## 📅 Week 2 – Searching & Sorting Algorithms
 
-**Language:** Java
+**Language:** C++
 
 ### 📚 Topics Covered
 - Linear Search
@@ -60,7 +60,7 @@ This repository contains my weekly programming module submissions completed duri
 - Prioritize Bug Reports using Selection Sort
 
 ### 📄 Submission Includes
-- ✅ Java source code
+- ✅ C++ source code
 - ✅ Logic and approach
 - ✅ Time & Space Complexity
 - ✅ Executed output proof
@@ -69,7 +69,7 @@ This repository contains my weekly programming module submissions completed duri
 
 ## 📅 Week 3 – Advanced Sorting Algorithms
 
-**Language:** Java
+**Language:** C++
 
 ### 📚 Topics Covered
 - Merge Sort
@@ -86,7 +86,7 @@ This repository contains my weekly programming module submissions completed duri
 - Emergency Response Time Analysis
 
 ### 📄 Submission Includes
-- ✅ Java implementations
+- ✅ C++ implementations
 - ✅ Logic and approach
 - ✅ Time & Space Complexity
 - ✅ Executed output proof
@@ -95,7 +95,7 @@ This repository contains my weekly programming module submissions completed duri
 
 ## 📅 Week 4 – Time & Space Complexity Analysis
 
-**Language:** Java
+**Language:** C++
 
 ### 📚 Topics Covered
 - Algorithm Analysis
@@ -125,7 +125,7 @@ This repository contains my weekly programming module submissions completed duri
 # 📄 Repository Contents
 
 ```
-Module-Submission/
+Module_Shop1/
 │
 ├── README.md
 ├── Week_1_Module_Submission.pdf
@@ -155,7 +155,6 @@ Each PDF contains:
 # 🛠️ Technologies Used
 
 - 💻 C++
-- ☕ Java
 - 🌿 Git
 - 🐙 GitHub
 - 📄 PDF Documentation
